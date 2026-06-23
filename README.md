@@ -170,7 +170,3 @@ The API key is injected at build time via `BuildConfig.ANTHROPIC_API_KEY` and at
 | `POST_NOTIFICATIONS` | Daily streak reminders (Android 13+) |
 
 ---
-
-## License
-
-This project was built as a mobile app development assignment. See your institution's academic policy for usage terms.
